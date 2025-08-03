@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive for Desktop\Mob\tab </title>
+    <link rel="stylesheet" href="./style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="left">
+                <div class="logo">
+                    Abdullah.
+            </div>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <div class="right" id="navMenu">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+        </div>
+    </header>
+    <div class="container">
+        <section class="sect1">
+            <div class="top">
+            <h1>Hello, I'm <span>Abdullah</span></h1>
+            <h6>i'm full stack developer who loves crafting beautiful web experiences.</h6>
+            <button>Let's connect</button>
+            </div>
+
+        </section>
+       <section class="sect2"> 
+  <div class="left">
+    <img src="./WhatsApp Image 2025-07-23 at 01.40.40_5f3975a6.jpg" alt="image" class="image">
+  </div>
+  <div class="right">
+    <h1>About Me</h1>
+    <p>
+      I specialize in creating interactive and visually stunning websites. 
+      I enjoy learning new technologies and solving complex coding challenges.
+    </p>
+  </div>
+</section>
+ <section class="sect3">
+        <h2>My Work</h2>
+            <div class="gallery">
+                <img src="./images.jpeg" class="image1" alt="image1">
+                <img src="./images.jpeg" class="image2" alt="img2">
+                <img src="./images.jpeg" class="image3" alt="img3">
+                <img src="./images.jpeg" class="image4" alt="img3">
+            </div>
+            </section>
+            <section class="sect4">
+                <div class="top"> <h1> Contact Me</h1></div>
+                <div class="bottom">
+                    <form action="">
+                        <input type="text" placeholder="Your name"> <br>
+                        <input type="email" placeholder="Your Email"> <br>
+                        <textarea name="" placeholder="Your Message" id=""></textarea>
+                        <button>send Message</button>
+                    </form>
+                </div>
+            </section>
+            <footer>
+                @ abdullah 2025 all rights reserved.
+            </footer>
+    </div>
+
+
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+  }
+</script>
+
+
+    
+</body>
+</html>
